@@ -1,0 +1,13 @@
+main {
+    background-color: var(--shape-body);
+    flex: 1;
+    border-radius: 15px;
+    padding: 80px 120px;
+    overflow-y: auto;
+    min-width: 0;
+}
+
+.main-container h1 {
+    font-family: var(--font-family-titles);
+    color: var(--text-heading);
+}

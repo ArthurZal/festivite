@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+    --brand-light: #59B2FF;
+    --brand-mid: #3487CF;
+    --brand-dark: #1D6FB6;
+
+    --purple: #B259FF;
+    --fuschia: #FF59F9;
+    --pink: #FF598B;
+    --orange: #FF8B59;
+    --yellow: #FFCD59;
+    --lime: #E1FF59;
+    --green: #59FF91;
+    --cyan: #59FFF9;
+    --navy: #6A59FF;
+
+    --danger: #FF5959;
+    
+    --input-base: #1C1F21;
+    --input-stroke: #363B40;
+    --input-placeholder: #869198;
+
+    --shape-backgroud: #131516;
+    --shape-body: #212427;
+    --shape-button: #2D3136;
+    --shape-hover: #383D42;
+
+    --text-body: #C8CDD0;
+    --text-heading: #F9F9F9;
+
+    --font-family-logo: 'Leckerli One', cursive;
+    --font-family-titles: "Baloo 2", sans-serif; 
+    --font-family-body: 'Open Sans', sans-serif;
+
+    --text-logo: 400 2.5rem var(--font-family-logo);
+
+    --text-title-md: 700 1.75rem var(--font-family-titles);
+    --text-title-sm: 700 1.125rem var(--font-family-titles);
+
+    --text-body-md: 400 1rem var(--font-family-body);
+    --text-body-sm: 400 .875rem var(--font-family-body);
+    --text-body-xs: 400 .75rem var(--font-family-body);
+
+}
+
+body {
+    background-color: var(--shape-backgroud);
+}
+
+.app {
+    display: flex;
+    height: 100vh;
+    max-width: 1280px;
+    padding: 20px;
+    gap: 20px;
+    margin: auto;
+}
+
+.flex {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+textarea {
+    background-color: var(--input-base);
+    width: 100%;
+    height: 8.5rem;
+    border: 1px solid var(--input-stroke);
+    border-radius: .5rem;
+    padding: 1rem;
+
+    font: var(--text-body-md);
+     
+}
+
